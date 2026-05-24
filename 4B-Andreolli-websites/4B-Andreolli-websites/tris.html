@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="it">
+    <head>
+        <meta charset="UTF-8">
+        <meta>
+        <meta name="description" content="sito-di-ginny">
+        <meta name="keywords" content="Tris">
+        <meta name="author" content="Ginevra Andreolli">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" type="text/css" href="css\style.css">
+        <link rel="stylesheet" type="text/css" href="css\tris.css">
+        
+    </head>
+    <body>
+        <header>  
+        <div id="titolo">Sito di Ginny</div>
+        <div id="navbar">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="history.html">History</a></li>
+                <li><a href="tris.html" class="active">Gioca!</a></li>
+                <li><a href="quiz.html" >Quiz</a></li>
+            </ul>
+        </div>
+       </header> 
+
+        <div id="contenuto">
+            <h1>Tris</h1>
+            <h2>prova a vincere!</h2>
+            <div class="container">
+            <div class="square">
+                <div class="row">
+                    <button id="cell-0-0" class="cell" onclick="setSymbol(0, 0)"></button>
+                    <button id="cell-0-1"class="cell"onclick="setSymbol(0, 1)"></button>
+                    <button id="cell-0-2"class="cell"onclick="setSymbol(0, 2)"></button>
+
+                </div>
+                <div class="row">
+                    <button id="cell-1-0"class="cell"onclick="setSymbol(1, 0)"></button>
+                    <button id="cell-1-1"class="cell"onclick="setSymbol(1, 1)"></button>
+                    <button id="cell-1-2"class="cell"onclick="setSymbol(1, 2)"></button>
+
+                </div>
+                <div class="row">
+                    <button id="cell-2-0"class="cell"onclick="setSymbol(2, 0)"></button>
+                    <button id="cell-2-1"class="cell"onclick="setSymbol(2, 1)"></button>
+                    <button id="cell-2-2"class="cell"onclick="setSymbol(2, 2)"></button>
+                    
+                </div>
+            </div>
+        </div>
+            
+            
+            
+        </div>
+
+       <footer> 
+        <div id="footer">
+            <p>Sito di</p>
+            <a href="mailto:ginevra.andreolli@salesiani.novara.it">Ginevra Andreolli</a>
+            <p>Liceo Scientifico Salesiani Novara, Baluardo La Marmora, 14, 28100 Novara NO, anno:2025-2026, classe: 4B</p>
+            <a target="_blank" href="http://www.salesianinovara.it/">www.salesianinovara.it</a>
+        </div>
+       </footer> 
+
+       <script src="js/game.js" ></script>
+   
+
+    </body>
+</html>

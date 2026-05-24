@@ -1,0 +1,29 @@
+body{background-color: rgb(223, 195, 212);}
+
+#titolo{
+    color:rgb(60, 7, 73);
+    background-color: rgb(181, 133, 212);
+    height: 60px;
+    font:bold 114% Arial,sans-serif;}
+
+#navbar{
+    background-color: azure;
+    border: 3px solid rgb(126, 36, 211);}
+
+#navbar li{color:rgb(69, 14, 83);}
+
+#navbar a:visited{color:green;}
+#navbar a:hover{color:rgb(240, 77, 213);}
+
+#navbar a.active{color:brown}
+
+h1{color: rgb(60, 7, 73);
+font:bold 200% Arial,sans-serif;}
+
+#contenuto{
+    color:rgb(68, 6, 70);
+    background-color: rgb(221, 124, 192);
+    
+    }
+
+

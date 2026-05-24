@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="it">
+    <head>
+        <meta charset="UTF-8">
+        <meta>
+        <meta name="description" content="sito-di-ginny">
+        <meta name="keywords" content="quiz">
+        <meta name="author" content="Ginevra Andreolli">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" type="text/css" href="css\style.css">
+        <link rel="stylesheet" type="text/css" href="css\quiz.css">
+        <script src="js\quiz.js"></script>
+
+
+    </head>
+
+    <body>
+      <header>  
+        <div id="titolo">Sito di Ginny</div>
+        <div id="navbar">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="history.html">History</a></li>
+                <li><a href="tris.html" >Gioca!</a></li>
+                <li><a href="quiz.html" class="active">Quiz</a></li>
+            </ul>
+        </div>
+       </header> 
+
+        <div id="contenuto">
+            <h1>Quiz</h1>
+            <h2>Mettiti alla prova!</h2>
+            <div class="quiz-container">
+                <div id="start-screen">
+                    <h3>Gaming e gioco d'azzardo</h3>
+                    <p>Scopri quante ne sai sul gaming, eSport, Gaming Disorder, gioco d'azzardo e normativa italiana.</p>
+                    <button onclick="startQuiz()">Inizia il quiz</button>
+                </div>
+                <div id="question-screen">
+                    <p id="question-number"></p>
+                    <h3 id="question-text"></h3>
+                    <div id="answers"></div>
+                    <p id="feedback"></p>
+                    <button id="next-button" onclick="nextQuestion()" disabled>Prossima domanda</button>
+                </div>
+                <div id="result-screen">
+                    <h3>Punteggio finale</h3>
+                    <p id="result-text"></p>
+                    <button onclick="restartQuiz()">Ricomincia il quiz</button>
+                </div>
+            </div>
+        </div>
+
+       <footer> 
+        <div id="footer">
+            <p>Sito di</p>
+            <a href="mailto:ginevra.andreolli@salesiani.novara.it">Ginevra Andreolli</a>
+            <p>Liceo Scientifico Salesiani Novara, Baluardo La Marmora, 14, 28100 Novara NO, anno:2025-2026, classe: 4B</p>
+            <a target="_blank" href="http://www.salesianinovara.it/">www.salesianinovara.it</a>
+        </div>
+       </footer> 
+
+
+
+    </body>
+</html>
